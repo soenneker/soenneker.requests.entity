@@ -45,7 +45,7 @@
     </ItemGroup>
 
     <ItemGroup>
-        <PackageReference Include="Soenneker.Attributes.PublicOpenApiObject" Version="11.0.70" />
-        <PackageReference Include="Soenneker.Attributes.Validation.Guid.Nullable" Version="11.0.291" />
+        <PackageReference Include="Soenneker.Attributes.PublicOpenApiObject" Version="11.0.71" />
+        <PackageReference Include="Soenneker.Attributes.Validation.Guid.Nullable" Version="11.0.292" />
     </ItemGroup>
 </Project>
